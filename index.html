@@ -2204,10 +2204,10 @@ void main() {
 
       // Calibrated for premultipliedAlpha: true + blendFuncSeparate(SRC_ALPHA, ONE, ONE, ONE_MINUS_SRC_ALPHA)
       float baseAlpha = (kind > 1.5)
-        ? 0.20
-        : (kind > 0.5 ? 0.50 : (vIsBokeh > 0.5 ? 0.56 : 0.24));
-      float sparseDim = mix(0.62, 1.0, smoothstep(0.24, 0.70, uDensityGate));
-      float galaxyDim = mix(1.0, 0.76, m);
+        ? 0.28
+        : (kind > 0.5 ? 0.65 : (vIsBokeh > 0.5 ? 0.76 : 0.38));
+      float sparseDim = mix(0.65, 1.0, smoothstep(0.24, 0.70, uDensityGate));
+      float galaxyDim = mix(1.0, 0.78, m);
       vAlpha = baseAlpha * twinkle * densityMask * igniteMask * sparseDim * galaxyDim;
     }
   `;
